@@ -1,0 +1,9 @@
+[component]
+name = "battery-manager"
+description = "Battery monitoring and power management"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+category = "hardware"
+provides = ["battery-status", "power-profiles"]
+depends = []
+entrypoint = "sigmaos-battery-manager"
