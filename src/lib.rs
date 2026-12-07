@@ -117,9 +117,7 @@ impl Battery {
     /// Returns battery health as a percentage (0-100) based on capacities.
     pub fn health_percent(&self) -> Option<f64> {
         match (self.design_capacity_mah, self.full_charge_capacity_mah) {
-            (Some(design), Some(full)) if design > 0 => {
-                Some((full as f64 / design as f64) * 100.0)
-            }
+            (Some(design), Some(full)) if design > 0 => Some((full as f64 / design as f64) * 100.0),
             _ => None,
         }
     }
@@ -267,7 +265,10 @@ impl BatteryManager {
         if let Some(parent) = self.state_path.parent() {
             fs::create_dir_all(parent)?;
         }
-        fs::write(&self.state_path, serde_json::to_string_pretty(&self.config)?)?;
+        fs::write(
+            &self.state_path,
+            serde_json::to_string_pretty(&self.config)?,
+        )?;
         Ok(())
     }
 

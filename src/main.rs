@@ -17,7 +17,9 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         eprintln!("  batteries               List batteries");
         eprintln!("  add <id>                Add battery");
         eprintln!("  remove <id>             Remove battery");
-        eprintln!("  charge <id> <pct> <status>  Update charge (charging|discharging|full|notcharging)");
+        eprintln!(
+            "  charge <id> <pct> <status>  Update charge (charging|discharging|full|notcharging)"
+        );
         eprintln!("  power-source <ac|battery|ups|unknown>  Set power source");
         eprintln!("  profile-ac <performance|balanced|powersaver>  Set AC profile");
         eprintln!("  profile-battery <performance|balanced|powersaver>  Set battery profile");
@@ -35,15 +37,23 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             println!("Battery saver: {}", mgr.config.battery_saver);
             println!("Batteries: {}", mgr.config.batteries.len());
             for b in mgr.list_batteries() {
-                println!("  {}: {}% {:?} health={:?} temp={:?} cycles={:?}",
-                    b.id, b.charge_percent, b.status, b.health_percent(),
-                    b.temperature_dc, b.cycle_count);
+                println!(
+                    "  {}: {}% {:?} health={:?} temp={:?} cycles={:?}",
+                    b.id,
+                    b.charge_percent,
+                    b.status,
+                    b.health_percent(),
+                    b.temperature_dc,
+                    b.cycle_count
+                );
             }
         }
         "batteries" => {
             for b in mgr.list_batteries() {
-                println!("{} {}% {:?} mfr={:?} model={:?} tech={:?}",
-                    b.id, b.charge_percent, b.status, b.manufacturer, b.model, b.technology);
+                println!(
+                    "{} {}% {:?} mfr={:?} model={:?} tech={:?}",
+                    b.id, b.charge_percent, b.status, b.manufacturer, b.model, b.technology
+                );
             }
         }
         "add" => {
