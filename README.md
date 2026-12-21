@@ -30,5 +30,5 @@ sigmaos-battery-manager path
 ## See Also
 
 - [SigmaOS-power-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-power-manager)
-- [SigmaOS-suspend](https://github.com/AaryanSinghChauhan09/SigmaOS-suspend)
+- [SigmaOS-suspend](https://github.com/AaryanSinghChauhan09/SigmaOS-sleep)
 - [SigmaOS-system-monitor](https://github.com/AaryanSinghChauhan09/SigmaOS-system-monitor)
