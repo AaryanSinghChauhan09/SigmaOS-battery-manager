@@ -7,3 +7,6 @@ category = "hardware"
 provides = ["battery-status", "power-profiles"]
 depends = []
 entrypoint = "sigmaos-battery-manager"
+
+[maturity]
+status = "implemented"
