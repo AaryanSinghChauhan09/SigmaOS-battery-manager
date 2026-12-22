@@ -29,6 +29,6 @@ sigmaos-battery-manager path
 
 ## See Also
 
-- [SigmaOS-power-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-power-manager)
-- [SigmaOS-suspend](https://github.com/AaryanSinghChauhan09/SigmaOS-sleep)
-- [SigmaOS-system-monitor](https://github.com/AaryanSinghChauhan09/SigmaOS-system-monitor)
+- [SigmaOS-power-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-power-manager) — Pure Rust policy for lid-close and idle-timeout decisions; delegates hardware actions to integration backends
+- [SigmaOS-sleep](https://github.com/AaryanSinghChauhan09/SigmaOS-sleep) — sleep(1)-compatible pause-for-interval tool
+- [SigmaOS-system-monitor](https://github.com/AaryanSinghChauhan09/SigmaOS-system-monitor) — System monitor for SigmaOS
