@@ -6,7 +6,7 @@ Battery monitoring and power management
 
 SigmaOS-battery-manager is a SigmaOS component. **Category:** hardware
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-battery-manager`
 
 **Depends on:** (none)
 
