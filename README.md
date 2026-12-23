@@ -27,6 +27,13 @@ sigmaos-battery-manager saver-threshold <pct>
 sigmaos-battery-manager path
 ```
 
+## Build & Test
+
+```sh
+cargo build
+cargo test
+```
+
 ## See Also
 
 - [SigmaOS-power-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-power-manager) — Pure Rust policy for lid-close and idle-timeout decisions; delegates hardware actions to integration backends
